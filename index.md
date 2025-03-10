@@ -42,7 +42,7 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
 # Publications
 ## Journal Papers
 
-1. **Haoran Peng**, and Li-Chun Wang, “Energy Harvesting Reconfigurable Intelligent Surface for UAV Based on Robust Deep Reinforcement Learning”, **IEEE Trans. Wireless Commun.**, vol. 22, no. 10, pp. 6826-6838, Oct. 23, 2023, doi: [10.1109/TWC.2023.3245820](https://doi.org/10.1109/TWC.2023.3245820) [[Paper]](https://doi.org/10.1109/TWC.2023.3245820) [[Code]](https://github.com/Haoran-Peng/UAV-RIS_EnergyHarvesting) **(中科院一区，CCF-B)**
+1. **Haoran Peng**, and Li-Chun Wang, “Energy Harvesting Reconfigurable Intelligent Surface for UAV Based on Robust Deep Reinforcement Learning”, **IEEE Trans. Wireless Commun.**, vol. 22, no. 10, pp. 6826-6838, Oct. 23, 2023, doi: [10.1109/TWC.2023.3245820](https://doi.org/10.1109/TWC.2023.3245820) [[Paper]](https://doi.org/10.1109/TWC.2023.3245820) [[Code]](https://github.com/Haoran-Peng/UAV-RIS_EnergyHarvesting) [[Slides]](https://github.com/Haoran-Peng/Haoran-Peng.github.io/blob/gh-pages/Slides/EH_RIS.pdf) **(中科院一区，CCF-B)**
    
 2. **Haoran Peng**, Ching-Chieh Hsia, Zhu Han, and Li-Chun Wang, “A Generalized Delay and Backlog Analysis for Multiplexing URLLC and eMBB: Reconfigurable Intelligent Surfaces or Decode-and-Forward?”, Early Access, Sep. 2023, **IEEE Trans. Wireless Commun.** [[Code]](https://github.com/Haoran-Peng/MartingaleMultiHop/tree/main) **(中科院一区，CCF-B)**
 
@@ -51,6 +51,10 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
 4. **Haoran Peng**, Ang-Hsun Tsai, Li-Chun Wang, and Zhu Han, “LEOPARD: Parallel Optimal Deep Echo State Network Prediction Improves Service Coverage for UAV-assisted Outdoor Hotspots”,  **IEEE Trans. Cogn. Commun. Netw.**, vol. 8, no. 1, pp. 282-295, Mar. 2022. [[Paper]](https://ieeexplore.ieee.org/document/9548955) [[Slides]](https://haoran-peng.github.io/Slides/LEOPARD_TCCN.pdf) [[Code]](https://github.com/Haoran-Peng/parallel_deep_echo_state_network) **(中科院一区)**
    
 5. **Haoran Peng**, Yen-Ting Lin, Cheng-Yuan Ho, and Li-Chun Wang, “Energy Efficiency Optimization for IoT Systems with Reconfigurable Intelligent Surfaces: A Self-Supervised Reinforcement Learning Approach”, has submitted to **IEEE Trans. Wireless Commun.** *(under review)*.
+
+6. **Haoran Peng**, Hanif Rahbari, Shanchieh Jay Yang, and Li-Chun Wang, “Resilient V2X Spectrum Sharing via Non-cooperative Learning in Adversarial Settings”, has submitted to **IEEE Trans. Wireless Commun.** *(under review)*.
+   
+7. **Haoran Peng**, and Ying-Jun Angela Zhang, “Graph Attention-based Decentralized Actor-Critic for Dual-Objective Control of Multi-UAV Swarms”, has submitted to **IEEE Trans. Mob. Comput.** *(under review)*.
 
 ## Conference Papers
 
