@@ -10,7 +10,7 @@ National Yang Ming Chiao Tung University<br>
 (Previously National Chiao Tung University)<br>
 Rm. 516, MIRC Bldg, 1001 University Road<br>
 Hsinchu, Taiwan 300<br> -->
-Email: hrmpeng[@]gmail.com / haoranpeng[@]cuhk.edu.hk
+Email: haoranpeng[@]cuhk.edu.hk
 
 <!--[[LinkedIn]](https://www.linkedin.com/in/phr-michael/)  -->
 [[Google Scholar]](https://scholar.google.com/citations?hl=zh-TW&user=SXUH6y4AAAAJ)
