@@ -55,7 +55,7 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
 6. **Haoran Peng**, Hanif Rahbari, Shanchieh Jay Yang, and Li-Chun Wang, “Resilient V2X Spectrum Sharing via Non-cooperative Learning in Adversarial Settings”, has submitted to **IEEE Trans. Wireless Commun.** *(under review)*.
    
 7. **Haoran Peng**, and Ying-Jun Angela Zhang, “Graph Attention-based Decentralized Actor-Critic for Dual-Objective Control of Multi-UAV Swarms”, has submitted to **IEEE Trans. Mob. Comput.** *(under review)*.
-
+-->
 ## Conference Papers
 
  1. **Haoran Peng**, Hanif Rahbari, Shanchieh Jay Yang, and Li-Chun Wang, “Non-cooperative Learning for Robust Spectrum Sharing in Connected Vehicles with Malicious Agents”, in *Proc. IEEE Glob. Commun. Conf. (GLOBECOM)*, Rio de Janeiro, Brazil, Dec. 2022, pp. 1769-1775. [[Paper]](https://ieeexplore.ieee.org/document/10000791)
