@@ -38,8 +38,8 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
 **University of Electronic Science and Technology of China, Chengdu**<br>
 *Sep. 2011 - Jul. 2015*
 >*Bachelor of Engineering in Computer Software Engineering* 
-<!--
-# Publications
+
+<!--# Publications
 ## Journal Papers
 
 1. **Haoran Peng**, and Li-Chun Wang, “Energy Harvesting Reconfigurable Intelligent Surface for UAV Based on Robust Deep Reinforcement Learning”, **IEEE Trans. Wireless Commun.**, vol. 22, no. 10, pp. 6826-6838, Oct. 23, 2023, doi: [10.1109/TWC.2023.3245820](https://doi.org/10.1109/TWC.2023.3245820) [[Paper]](https://doi.org/10.1109/TWC.2023.3245820) [[Code]](https://github.com/Haoran-Peng/UAV-RIS_EnergyHarvesting) [[Slides]](https://github.com/Haoran-Peng/Haoran-Peng.github.io/blob/gh-pages/Slides/EH_RIS.pdf) **(中科院一区，CCF-B)**
