@@ -16,11 +16,11 @@ Email: haoranpeng[@]cuhk.edu.hk
 [[Google Scholar]](https://scholar.google.com/citations?hl=zh-TW&user=SXUH6y4AAAAJ)
 
 
-# About me
+<!--# About me
 I am a postdoctoral researcher (with a Postdoctoral Fellowship) at *The Chinese University of Hong Kong (CUHK)* supervised by [Prof. Angela Yingjun Zhang](https://staff.ie.cuhk.edu.hk/~yjzhang/). Prior to that, I received my Ph.D. degree (Honors, 杰出毕业生) in Electronics and Electrical Engineering from National Yang Ming Chiao Tung University (previously National Chiao Tung University) in 2022, where [Prof. Li-Chun Wang](https://wang.web.nycu.edu.tw/) advised me. Previously, I received my BEng degree at the University of Electronic Science and Technology of China (UESTC), Chengdu, China in 2015. From 2015 to 2018, I was a full-time software engineer and launched a tech startup with my friends. Unfortunately, it didn't succeed. <br>
 
 I did a visiting research at Rochester Institute of Technology in the summer of 2021, advised by [Prof. Shanchieh Yang](https://www.rit.edu/directory/sjyeec-shanchieh-yang) and [Prof. Hanif Rahbari](http://rahbari.csec.rit.edu/).
- 
+ -->
 # Research Interests
 
 I have developed a particular interest in ***Machine Learning for Wireless Communications***, on which I have published several related articles.
@@ -38,7 +38,7 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
 **University of Electronic Science and Technology of China, Chengdu**<br>
 *Sep. 2011 - Jul. 2015*
 >*Bachelor of Engineering in Computer Software Engineering* 
-
+<!--
 # Publications
 ## Journal Papers
 
@@ -69,7 +69,7 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
  5. **Haoran Peng**, Pei-Chen Chen, Pin-Hua Chen, Yung-Shun Yang, Ching-Chieh Hsia, and Li-Chun Wang, “6G toward Metaverse: Technologies, applications, and challenges,” in *Proc. IEEE VTS Asia Pac. Wireless Commun. Symp. (APWCS)*, Aug. 2022, pp. 6—10. [[Paper]](https://ieeexplore.ieee.org/abstract/document/9906483)
  
  6. Li-Chun Wang, **Haoran Peng**, Cheng-Sen Huang, and Ang-Hsun Tsai, “Latest Advances in Spectrum Management for 6G Communications”, in *Proc. IEEE Wireless Opt. Commun. Conf. (WOCC)*, Oct. 2021, pp. 295—297. [[Paper]](https://ieeexplore.ieee.org/document/9603218)
-
+-->
 # Selected Research Experience
 
 **Universal Global Scientific Industrial CO., LTD., Taiwan**<br>
