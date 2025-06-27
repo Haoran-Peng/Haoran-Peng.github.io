@@ -21,6 +21,12 @@ I am a postdoctoral researcher (with a Postdoctoral Fellowship) at *The Chinese 
 
 I did a visiting research at Rochester Institute of Technology in the summer of 2021, advised by [Prof. Shanchieh Yang](https://www.rit.edu/directory/sjyeec-shanchieh-yang) and [Prof. Hanif Rahbari](http://rahbari.csec.rit.edu/).
  -->
+
+# About me
+I am a postdoctoral researcher (with a Postdoctoral Fellowship) at *The Chinese University of Hong Kong (CUHK, 香港中文大学)*. Prior to that, I received my Ph.D. degree (Honors, 杰出毕业生) in Electronics and Electrical Engineering from National Yang Ming Chiao Tung University (previously National Chiao Tung University, 台湾交通大学) in 2022. Previously, I received my B.Eng degree at the University of Electronic Science and Technology of China (UESTC， 电子科技大学), Chengdu, China in 2015. From 2015 to 2018, I was a full-time software engineer and launched a tech startup with my friends. Unfortunately, it didn't succeed. <br>
+
+I did a visiting research at Rochester Institute of Technology （罗切斯特理工学院） in the summer of 2021.
+ 
 # Research Interests
 
 I have developed a particular interest in ***Machine Learning for Wireless Communications***, on which I have published several related articles.
@@ -39,7 +45,7 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
 *Sep. 2011 - Jul. 2015*
 >*Bachelor of Engineering in Computer Software Engineering* 
 
-<!--# Publications
+# Publications
 ## Journal Papers
 
 1. **Haoran Peng**, and Li-Chun Wang, “Energy Harvesting Reconfigurable Intelligent Surface for UAV Based on Robust Deep Reinforcement Learning”, **IEEE Trans. Wireless Commun.**, vol. 22, no. 10, pp. 6826-6838, Oct. 23, 2023, doi: [10.1109/TWC.2023.3245820](https://doi.org/10.1109/TWC.2023.3245820) [[Paper]](https://doi.org/10.1109/TWC.2023.3245820) [[Code]](https://github.com/Haoran-Peng/UAV-RIS_EnergyHarvesting) [[Slides]](https://github.com/Haoran-Peng/Haoran-Peng.github.io/blob/gh-pages/Slides/EH_RIS.pdf) **(中科院一区，CCF-B)**
@@ -55,8 +61,9 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
 6. **Haoran Peng**, Hanif Rahbari, Shanchieh Jay Yang, and Li-Chun Wang, “Resilient V2X Spectrum Sharing via Non-cooperative Learning in Adversarial Settings”, has submitted to **IEEE Trans. Wireless Commun.** *(under review)*.
    
 7. **Haoran Peng**, and Ying-Jun Angela Zhang, “Graph Attention-based Decentralized Actor-Critic for Dual-Objective Control of Multi-UAV Swarms”, has submitted to **IEEE Trans. Mob. Comput.** *(under review)*.
--->
-<!--## Conference Papers
+
+
+## Conference Papers
 
  1. **Haoran Peng**, Hanif Rahbari, Shanchieh Jay Yang, and Li-Chun Wang, “Non-cooperative Learning for Robust Spectrum Sharing in Connected Vehicles with Malicious Agents”, in *Proc. IEEE Glob. Commun. Conf. (GLOBECOM)*, Rio de Janeiro, Brazil, Dec. 2022, pp. 1769-1775. [[Paper]](https://ieeexplore.ieee.org/document/10000791)
  
@@ -69,7 +76,7 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
  5. **Haoran Peng**, Pei-Chen Chen, Pin-Hua Chen, Yung-Shun Yang, Ching-Chieh Hsia, and Li-Chun Wang, “6G toward Metaverse: Technologies, applications, and challenges,” in *Proc. IEEE VTS Asia Pac. Wireless Commun. Symp. (APWCS)*, Aug. 2022, pp. 6—10. [[Paper]](https://ieeexplore.ieee.org/abstract/document/9906483)
  
  6. Li-Chun Wang, **Haoran Peng**, Cheng-Sen Huang, and Ang-Hsun Tsai, “Latest Advances in Spectrum Management for 6G Communications”, in *Proc. IEEE Wireless Opt. Commun. Conf. (WOCC)*, Oct. 2021, pp. 295—297. [[Paper]](https://ieeexplore.ieee.org/document/9603218)
--->
+
 # Selected Research Experience
 
 **Universal Global Scientific Industrial CO., LTD., Taiwan**<br>
@@ -85,10 +92,11 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
 1. IEEE Transactions on Cognitive Communications and Networking
 2. IEEE Transactions on Wireless Communications
 3. IEEE Transactions on Vehicle Technology
-4. IEEE Wireless Communications
-5. IEEE Communications Magazine
-6. 2022 IEEE International Conference on Communications (ICC) Workshop
-7. IEEE Vehicular Technology Conference ***TPC Member***
+4. IEEE Transactions on Mobile Computing
+5. IEEE Wireless Communications
+6. IEEE Communications Magazine
+7. 2022 IEEE International Conference on Communications (ICC) Workshop
+8. IEEE Vehicular Technology Conference ***TPC Member***
 
 # Selected Awards & Scholarship
 
