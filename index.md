@@ -44,7 +44,7 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
 **University of Electronic Science and Technology of China, Chengdu**<br>
 *Sep. 2011 - Jul. 2015*
 >*Bachelor of Engineering in Computer Software Engineering* 
-
+<!--
 # Publications
 ## Journal Papers
 
@@ -76,7 +76,7 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
  5. **Haoran Peng**, Pei-Chen Chen, Pin-Hua Chen, Yung-Shun Yang, Ching-Chieh Hsia, and Li-Chun Wang, “6G toward Metaverse: Technologies, applications, and challenges,” in *Proc. IEEE VTS Asia Pac. Wireless Commun. Symp. (APWCS)*, Aug. 2022, pp. 6—10. [[Paper]](https://ieeexplore.ieee.org/abstract/document/9906483)
  
  6. Li-Chun Wang, **Haoran Peng**, Cheng-Sen Huang, and Ang-Hsun Tsai, “Latest Advances in Spectrum Management for 6G Communications”, in *Proc. IEEE Wireless Opt. Commun. Conf. (WOCC)*, Oct. 2021, pp. 295—297. [[Paper]](https://ieeexplore.ieee.org/document/9603218)
-
+-->
 # Selected Research Experience
 
 **Universal Global Scientific Industrial CO., LTD., Taiwan**<br>
