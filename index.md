@@ -1,5 +1,5 @@
 # Haoran Peng (彭浩然)
-(A work-study-life balance people)<br>
+(Work-study-life balance)<br>
 
 Postdoctoral Fellow<br>
 Department of Information Engineering<br>
@@ -60,7 +60,7 @@ I have developed a particular interest in ***Machine Learning for Wireless Commu
 
 6. **Haoran Peng**, Hanif Rahbari, Shanchieh Jay Yang, and Li-Chun Wang, “Resilient V2X Spectrum Sharing via Non-cooperative Learning in Adversarial Settings”, has submitted to **IEEE Trans. Wireless Commun.** *(under review)*.
    
-7. **Haoran Peng**, and Ying-Jun Angela Zhang, “Graph Attention-based Decentralized Actor-Critic for Dual-Objective Control of Multi-UAV Swarms”, has submitted to **IEEE Trans. Wireless Commun.** *(under review)*.
+7. **Haoran Peng**, and Ying-Jun Angela Zhang, “Graph Attention-based Decentralized Actor-Critic for Dual-Objective Control of Multi-UAV Swarms”, has submitted to **IEEE Trans. Commun.** *(under review)*.
 
 
 ## Conference Papers
